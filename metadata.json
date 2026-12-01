@@ -1,0 +1,6 @@
+{
+  "name": "MedLedger",
+  "description": "Personal medical history ledger with Telegram symptom logging, prescription refill tracking, appointment management, interactive health trend charts, and printable summary reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
